@@ -27,3 +27,7 @@ Newest at the bottom. Format: `## YYYY-MM-DD HH:MM PT — Agent`.
 - QA pass: test agents ran a code audit, a read-only check of the live app, a device/readability pass (8 screen sizes, light + dark) and a stress test. 72 issues, 57 screenshots, in a private report for Michael.
 - Added board cards #40–#48 (QA fix 1–9). #40 (add a login) goes first. #41: the live Learn tab fails because `DB.library` in `lib/notion.js` can't be read by the integration, and `/report` asks Notion for the 31st of 30-day months.
 - No app code changed in this push.
+
+## 2026-12-15 21:10 PT — Claude
+- New Chrome extension in `extension/` (v1.0.0): side panel with Today, Save and Focus. It writes straight to Notion (Tasks, Quotes, Principles, Book Lessons) with the Level Up App token Michael pastes in, so it doesn't depend on the app's API or login. How to install and build: `extension/README.md`.
+- Branch `extension/v1.0.0`, not merged. No app code changed.

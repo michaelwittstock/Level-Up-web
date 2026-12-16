@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "Level Up",
+  "version": "1.0.0",
+  "description": "Save quotes, lessons and tasks from any page to your Level Up Notion, see your next one thing, and run focus sprints.",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Open Level Up"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "alarms",
+    "notifications",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "https://api.notion.com/*"
+  ],
+  "optional_host_permissions": [
+    "*://*/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "blocked.html"
+      ],
+      "matches": [
+        "*://*/*"
+      ]
+    }
+  ],
+  "omnibox": {
+    "keyword": "lu"
+  },
+  "commands": {
+    "save-selection": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      },
+      "description": "Save the highlighted text to Level Up"
+    }
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA05yi8ENCpZbT+PKKHt3aGfxfMvX4ODSliBvnAwV6M7V/mogrx25NwoPiPHqzXXsS0LnSK1eMmYzYYx2cGV37xHCDYZOA+EBairZjK7JvptuAy1aaZ5rm73Hv5xpSDTyWmtcmZuvZy7r40EAtw/50o190CLcVgoP99hVAU9xSrr7oHwNnG11KH3/Kodu5BOh9L+L6IXf8s2XpWaUo9VQ9yM02iuy4/c/ii6EMvs43P8GzRLr2ZpAkDFBbcIC4Ke72sb0upjJVB/RkD/fy8wh3PisZfJqLrpF2vdRgdHjhlC9RH8cJMa2iZcIhl8sdO9gxlDmhfw29786Q9wlA2sSrRQIDAQAB"
+}
